@@ -1,0 +1,1 @@
+**Hut:** A place for 4 people to stay. Reputation +1. Increases population limits by 4. Costs metal and rope (first one no rope). Once you get workers with this, you can assign them to useful tasks, such as water, food, meal, or rope collection.
