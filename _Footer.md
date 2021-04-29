@@ -1,0 +1,1 @@
+Beacon: Cost: 10 Metal, 1 Fuel Purpose: Decrease Movement Cost by 0.2; Increase Vision by 20; Effective Radius 3; Can only build 3 on each level.
