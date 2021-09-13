@@ -1,0 +1,1 @@
+Hey, umm, how do you upgrade the camp defenses? I know I'll figure it out later, I'm just wondering.
