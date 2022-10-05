@@ -1,5 +1,14 @@
-## Population
+## Basic
+### Tent
+*Foundation of a camp*   
+***Effects***
+```cpp
+The initial building for building in-camp stuff on a level.
+```
+***Special***  
+```AUTO BUILT AFTER BUILDING "CAMP"```
 
+## Population
 ### Campfire  
 *Increases rumor generation and unlocks upgrades.*  
 ***Effects***  
@@ -18,16 +27,29 @@ Food
 ```cpp
 Reputation + 0.5.
 Max pop. + 4.
-Costs metal.
 Once you get workers with this, you can assign them to do tasks. //such as water, food, metal, or rope collection.
 Increase raid possibility
 ```
+***Costs***  
+Metal
 
 ## Storage
 ### Storage
 *Increase resource storage.*  
 ***Effects***  
 ```cpp
-For all resources: Maximum storage += 50
+For all resources: Maximum storage + 50
 Increase raid possibility
 ```
+***Costs***
+Metal
+
+## Medical
+### Clinic
+*Enables healing injuries*  
+***Effects***
+```cpp
+Heal your injuries in 3 mins.
+```
+***Costs***  
+Metal
