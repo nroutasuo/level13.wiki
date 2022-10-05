@@ -1,3 +1,0 @@
-**Campfire:** Increases rumor generation and unlocks upgrades. Reputation + 2. Costs food. This allows you to "sit down" and talk to your residents, gaining rumors (until they run out) which can be used for some upgrades. It also unlocks upgrades.
-
-**Hut:** A place for 4 people to stay. Reputation + 0.5. Increases population limits by 4. Costs metal. Once you get workers with this, you can assign them to useful tasks, such as water, food, metal, or rope collection.
